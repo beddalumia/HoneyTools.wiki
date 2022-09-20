@@ -1,4 +1,5 @@
-**Welcome to the `HoneyTools` wiki!**    
+**Welcome to the `HoneyTools` wiki!**   
+ 
 Here we provide some examples of usage, both for the basic out-of-the-box functionality and for the flexible advanced capabilities.    
 Especially the latter would benefit from a continuous, incremental, extension, so if you find yourself using the library _creatively_ please consider to get in touch, so we can add document your use case therein!
 
