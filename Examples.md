@@ -17,9 +17,7 @@ Here we use only the `honeytools` and `honeyplots` high-level modules:
 ```
 Where in `hlattice` we would store the generated x,y coordinates, their "A" or "B" sublattice-character and integer indices to build consistently the nearest and next-nearest neighbors matrices. Anyhow you probably don't care, just declare a `type(xy_lattice` variable.    
 You would probably care instead about unit-cell initialization, which is done by passing a predefined orientation field (`armchair` or `zigzag`, they are constant expressions exported by the library, in most cases you don't want to customize your own orientation object, so we provide these two 🙃). You can instead change the lattice spacing and the origin, by passing the `size` and `origin` optional parameters (default values are `1` and `[0,0]`).    
-Finally `NN` and `NNN` are two logical masks two identify which lattice points are to be connected by a nearest-neighbors or next-nearest-neighbors hoppings (or something else[^1]). These are accepted by the plotting routines too, to allow easier visual exploration.
-
-[^1]: We also provide facilities to build nth-order shells, just call the `xy_shells` subroutine and build yourself the mask as `shell_table == distance_set(n)` (these are the two `intent(out)` variables in the call). Maybe I'll add an explicit example in the future.
+Finally `NN` and `NNN` are two logical masks two identify which lattice points are to be connected by a nearest-neighbors or next-nearest-neighbors hoppings (or something else<sup>[[1]](#footnote1)</sup>). These are accepted by the plotting routines too, to allow easier visual exploration.
 
 So, let's start with the examples!
 
@@ -140,7 +138,7 @@ Would draw also next-neighbor links!
 
 ```fortran
    do i = 2,5 ! triangles of size = 1 cannot exist
-      hlattice = get_triangle(i,mylayout)
+      hlattice = get_triangle(i,unit_cell(armchair))
       call xy_next_nearest_neighbors(hlattice,NNN,NN)
       call plot(hlattice,NN,NNN,figure_name='triangle'//str(i)//'.svg')
    enddo
@@ -150,5 +148,6 @@ Would draw also next-neighbor links!
 |:------:|:------:|:------:|:------:|
 ![triangle2](https://user-images.githubusercontent.com/56808633/191344869-61ccf9f3-9a90-42e0-a1fe-84405943885d.svg)|![triangle3](https://user-images.githubusercontent.com/56808633/191344879-3bc98e86-59b0-4fbb-bde3-f33719323840.svg)|![triangle4](https://user-images.githubusercontent.com/56808633/191344883-3e700e98-c239-403b-99ca-e00497e73c97.svg)|![triangle5](https://user-images.githubusercontent.com/56808633/191344888-48614337-bc97-4296-9795-d333a1302d54.svg)|
 
+---------------
 
-
+<a name="footnote1">[1]</a>: We also provide facilities to build nth-order shells, just call the `xy_shells` subroutine and build yourself the mask as `shell_table == distance_set(n)` (these are the two `intent(out)` variables in the call). Maybe I'll add an explicit example in the future.
