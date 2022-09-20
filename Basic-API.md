@@ -1,5 +1,3 @@
-## Basic API
-
 Here we use only the `honeytools` and `honeyplots` high-level modules:
 
 ```fortran
@@ -21,7 +19,7 @@ Finally `NN` and `NNN` are two logical masks two identify which lattice points a
 
 So, let's start with the examples!
 
-### 1. Increasing radius hexagonal flakes
+## 1. Increasing radius hexagonal flakes
 
 ```fortran
    mylayout = unit_cell(orientation=armchair)
@@ -97,7 +95,7 @@ And save to disk:
 `radius=4`|`radius=5`|`radius=6`|
 ![flake4](https://user-images.githubusercontent.com/56808633/191330607-9ba2c0a5-05ad-444b-b532-7bff03bd76a9.svg)|![flake5](https://user-images.githubusercontent.com/56808633/191330611-d1fa246f-96ef-48f6-946c-3ae7f0d6a764.svg)|![flake6](https://user-images.githubusercontent.com/56808633/191337814-703f1025-9dc6-4630-9575-8bb5eee5e032.svg)|
 
-### 2. Compare `armchair` and `zigzag` supercells
+## 2. Compare `armchair` and `zigzag` supercells
 
 ```fortran
    mylayout = unit_cell(armchair,size=1,origin=[-5,-18])
@@ -116,7 +114,7 @@ Would draw also next-neighbor links!
 |:----------------------:|:--------------------:|
 ![supercell_armchair](https://user-images.githubusercontent.com/56808633/191342634-f6a01356-1e95-45dc-93b5-0f3383dbc39a.svg)|![supercell_zigzag](https://user-images.githubusercontent.com/56808633/191342648-1879fdb8-e98b-4365-bf5b-47148e8c6d9b.svg)|
 
-### 3. What about _rectangular_ stripes?
+## 3. What about _rectangular_ stripes?
 
 ```fortran
    mylayout = unit_cell(armchair)
@@ -134,7 +132,7 @@ Would draw also next-neighbor links!
 |:----------------------:|:--------------------:|
 ![stripe_armchair](https://user-images.githubusercontent.com/56808633/191344075-41fd858c-8423-4a21-a987-89ac2061d21f.svg)|![stripe_zigzag](https://user-images.githubusercontent.com/56808633/191344088-90394a20-66a0-4889-9055-525ca822dbe5.svg)|
 
-### 4. Finally armchair triangular islands (zigzag up to you to experiment!)
+## 4. Finally armchair triangular islands (zigzag up to you to experiment!)
 
 ```fortran
    do i = 2,5 ! triangles of size = 1 cannot exist
