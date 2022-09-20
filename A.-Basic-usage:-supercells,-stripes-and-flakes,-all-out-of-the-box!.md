@@ -27,6 +27,11 @@ So, let's start with the examples!
       hlattice = get_flake(radius=i,layout=mylayout)
       if(i==1)then
          call xy_print(hlattice)
+         print*
+         print*, "NN matrix:"
+         do j = 1,hlattice%size
+            write(*,*) (NN(j,k), k=1,hlattice%size)
+         enddo
          call plot(hlattice,backend='gnuplot',set_terminal='dumb')
       endif
       call xy_nearest_neighbors(lattice=hlattice,nn_mask=NN)
@@ -60,6 +65,32 @@ Would print to standard output:
  site #          22 [x,y]:    2.5000000000000000      -0.86602540378443882     
  site #          23 [x,y]:    2.0000000000000000        1.7320508075688772     
  site #          24 [x,y]:    2.5000000000000000       0.86602540378443837     
+
+ NN matrix:
+ F T F F F T F F F T F F F F F F F F F F F F F F
+ T F T F F F F F T F F F F F F F F F F F F F F F
+ F T F T F F F F F F F F F F F F F F F F F F F F
+ F F T F T F F F F F F F F F F F F F F F F F F F
+ F F F T F T F F F F F T F F F F F F F F F F F F
+ T F F F T F F F F F T F F F F F F F F F F F F F
+ F F F F F F F T F T F F F F F F F T F F F F F F
+ F F F F F F T F T F F F F F F F F F F F F F F F
+ F T F F F F F T F F F F F F F F F F F F F F F F
+ T F F F F F T F F F F F F F T F F F F F F F F F
+ F F F F F T F F F F F F F T F T F F F F F F F F
+ F F F F T F F F F F F F T F F F F F F F F F F F
+ F F F F F F F F F F F T F T F F F F F F F F F F
+ F F F F F F F F F F T F T F F F F F F F T F F F
+ F F F F F F F F F T F F F F F T F F T F F F F F
+ F F F F F F F F F F T F F F T F F F F T F F F F
+ F F F F F F F F F F F F F F F F F T T F F F F F
+ F F F F F F T F F F F F F F F F T F F F F F F F
+ F F F F F F F F F F F F F F T F T F F F F F T F
+ F F F F F F F F F F F F F F F T F F F F F T F T
+ F F F F F F F F F F F F F T F F F F F F F T F F
+ F F F F F F F F F F F F F F F F F F F T T F F F
+ F F F F F F F F F F F F F F F F F F T F F F F T
+ F F F F F F F F F F F F F F F F F F F T F F T F
 
  > Gnuplot GUI popping up...
                                                                             
