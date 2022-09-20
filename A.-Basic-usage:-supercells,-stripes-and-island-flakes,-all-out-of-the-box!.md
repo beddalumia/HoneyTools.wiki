@@ -19,7 +19,7 @@ Finally `NN` and `NNN` are two logical masks two identify which lattice points a
 
 So, let's start with the examples!
 
-## 1. Increasing radius hexagonal flakes
+## 1. Increasing-radius hexagonal flakes
 
 ```fortran
    mylayout = unit_cell(orientation=armchair)
@@ -33,7 +33,7 @@ So, let's start with the examples!
       call plot(hlattice,NN,figure_name='flake'//str(i)//'.svg')
    enddo
 ```
-Woul print to standard output:
+Would print to standard output:
 
 ```
  site #           1 [x,y]:  -0.99999999999999989        0.0000000000000000     
