@@ -4,8 +4,8 @@ Especially the latter would benefit from a continuous, incremental, extension, s
 
 No more talk, here you have:
 
-- [A. Basic Usage](https://github.com/bellomia/HoneyTools/wiki/A.-Basic-Usage)
+- [BASIC USAGE](https://github.com/bellomia/HoneyTools/wiki/A.-Basic-usage:-supercells,-stripes-and-flakes,-all-out-of-the-box!)
 
-- [B. Advanced API](https://github.com/bellomia/HoneyTools/wiki/B.-Advanced-API)
+- [ADVANCED EXAMPLE](https://github.com/bellomia/HoneyTools/wiki/B.-An-advanced-example:-flake-with-random-vacancies-🚀)
 
 **NOTE:** what we do _not_ provide here is a full documentation of the library API, which you can find [here](https://bellomia.github.io/honeytools/).
