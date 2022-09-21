@@ -7,7 +7,7 @@ If you need finer control and/or customization you can directly use the low-leve
 - [`xy_coordinates`](https://github.com/bellomia/HoneyTools/blob/master/src/xy_coordinates.f90)
 - [`xy_neighbors`](https://github.com/bellomia/HoneyTools/blob/master/src/xy_neighbors.f90)
 
-To do that it is strongly advised to look carefully at the full [API documentation](https://bellomia.github.io/honeytools/). As a demonstration of the flexibility of the package we report here one notable example. 
+To do that it is strongly advised to look carefully at the full [API documentation](https://qcmplab.github.io/HoneyTools/). As a demonstration of the flexibility of the package we report here one notable example. 
 
 ## How to build hexagonal flakes with _random vacancies_?
 
