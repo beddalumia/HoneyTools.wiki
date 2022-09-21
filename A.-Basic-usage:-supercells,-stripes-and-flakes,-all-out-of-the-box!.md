@@ -163,11 +163,11 @@ Would draw also next-neighbor links!
 |:----------------------:|:--------------------:|
 ![stripe_armchair](https://user-images.githubusercontent.com/56808633/191429369-18b55155-3274-4548-aa13-5a38d36f8ea3.svg)|![stripe_zigzag](https://user-images.githubusercontent.com/56808633/191344088-90394a20-66a0-4889-9055-525ca822dbe5.svg)|
 
-## 4. Finally armchair triangular islands (zigzag up to you to experiment!)
+## 4. Finally zigzag triangular islands (armchair up to you to experiment!)
 
 ```fortran
    do i = 2,5 ! triangles of size = 1 cannot exist
-      hlattice = get_triangle(i,unit_cell(armchair))
+      hlattice = get_triangle(i,unit_cell(zigzag))
       call xy_next_nearest_neighbors(hlattice,NNN,NN)
       call plot(hlattice,NN,NNN,figure_name='triangle'//str(i)//'.svg')
    enddo
