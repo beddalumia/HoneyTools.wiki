@@ -149,7 +149,7 @@ Would draw also next-neighbor links!
 
 ```fortran
    mylayout = unit_cell(armchair)
-   hlattice = get_stripe(4,5,mylayout)
+   hlattice = get_stripe(5,9,mylayout)
    call xy_next_nearest_neighbors(hlattice,NNN,NN)
    call plot(hlattice,NN,NNN,figure_name='stripe_armchair.svg')
 
@@ -161,7 +161,7 @@ Would draw also next-neighbor links!
 
 |`stripe_armchair.svg`|`stripe_zigzag.svg`|
 |:----------------------:|:--------------------:|
-![stripe_armchair](https://user-images.githubusercontent.com/56808633/191344075-41fd858c-8423-4a21-a987-89ac2061d21f.svg)|![stripe_zigzag](https://user-images.githubusercontent.com/56808633/191344088-90394a20-66a0-4889-9055-525ca822dbe5.svg)|
+![stripe_armchair](https://user-images.githubusercontent.com/56808633/191429369-18b55155-3274-4548-aa13-5a38d36f8ea3.svg)|![stripe_zigzag](https://user-images.githubusercontent.com/56808633/191344088-90394a20-66a0-4889-9055-525ca822dbe5.svg)|
 
 ## 4. Finally armchair triangular islands (zigzag up to you to experiment!)
 
