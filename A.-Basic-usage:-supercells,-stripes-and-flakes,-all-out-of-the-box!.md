@@ -122,9 +122,9 @@ And save to disk:
 |[]()        |[]()        |[]()        |
 |:----------:|:----------:|:----------:|
 | `radius=1` | `radius=2` | `radius=3` |
-![flake1](https://user-images.githubusercontent.com/56808633/191330588-9644e9cf-5bc2-4a2c-9499-799ce99bb462.svg)|![flake2](https://user-images.githubusercontent.com/56808633/191330592-7e974357-14b4-4ed3-8b07-c6e08e9ddc74.svg)|![flake3](https://user-images.githubusercontent.com/56808633/191330600-7f24291e-d6f2-4d01-af59-b84e30166ee4.svg)|
+![flake1](gallery/flake1.svg)|![flake2](gallery/flake2.svg)|![flake3](gallery/flake3.svg)|
 `radius=4`|`radius=5`|`radius=6`|
-![flake4](https://user-images.githubusercontent.com/56808633/191330607-9ba2c0a5-05ad-444b-b532-7bff03bd76a9.svg)|![flake5](https://user-images.githubusercontent.com/56808633/191330611-d1fa246f-96ef-48f6-946c-3ae7f0d6a764.svg)|![flake6](https://user-images.githubusercontent.com/56808633/191337814-703f1025-9dc6-4630-9575-8bb5eee5e032.svg)|
+![flake4](gallery/flake4.svg)|![flake5](gallery/flake5.svg)|![flake6](gallery/flake6.svg)|
 
 ## 2. Compare `armchair` and `zigzag` supercells
 
@@ -143,7 +143,7 @@ Would draw also next-neighbor links!
 
 |`supercell_armchair.svg`|`supercell_zigzag.svg`|
 |:----------------------:|:--------------------:|
-![supercell_armchair](https://user-images.githubusercontent.com/56808633/191342634-f6a01356-1e95-45dc-93b5-0f3383dbc39a.svg)|![supercell_zigzag](https://user-images.githubusercontent.com/56808633/191342648-1879fdb8-e98b-4365-bf5b-47148e8c6d9b.svg)|
+![supercell_armchair](gallery/supercell_armchair.svg)|![supercell_zigzag](gallery/supercell_zigzag.svg)|
 
 ## 3. What about _rectangular_ stripes?
 
@@ -161,7 +161,7 @@ Would draw also next-neighbor links!
 
 |`stripe_armchair.svg`|`stripe_zigzag.svg`|
 |:----------------------:|:--------------------:|
-![stripe_armchair](https://user-images.githubusercontent.com/56808633/191429369-18b55155-3274-4548-aa13-5a38d36f8ea3.svg)|![stripe_zigzag](https://user-images.githubusercontent.com/56808633/191344088-90394a20-66a0-4889-9055-525ca822dbe5.svg)|
+![stripe_armchair](gallery/stripe_armchair.svg)|![stripe_zigzag](gallery/stripe_zigzag.svg)|
 
 ## 4. Finally zigzag triangular islands (armchair up to you to experiment!)
 
@@ -175,7 +175,7 @@ Would draw also next-neighbor links!
 
 |`size=2`|`size=3`|`size=4`|`size=5`|
 |:------:|:------:|:------:|:------:|
-![triangle2](https://user-images.githubusercontent.com/56808633/191344869-61ccf9f3-9a90-42e0-a1fe-84405943885d.svg)|![triangle3](https://user-images.githubusercontent.com/56808633/191344879-3bc98e86-59b0-4fbb-bde3-f33719323840.svg)|![triangle4](https://user-images.githubusercontent.com/56808633/191344883-3e700e98-c239-403b-99ca-e00497e73c97.svg)|![triangle5](https://user-images.githubusercontent.com/56808633/191344888-48614337-bc97-4296-9795-d333a1302d54.svg)|
+![triangle2](gallery/triangle2.svg)|![triangle3](gallery/triangle3.svg)|![triangle4](gallery/triangle4.svg)|![triangle5](gallery/triangle5.svg)|
 
 ---------------
 
