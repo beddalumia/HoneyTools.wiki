@@ -7,6 +7,6 @@ No more talk, here you have:
 
 - [BASIC USAGE](https://github.com/bellomia/HoneyTools/wiki/A.-Basic-usage:-supercells,-stripes-and-flakes,-all-out-of-the-box!)
 
-- [ADVANCED EXAMPLE](https://github.com/bellomia/HoneyTools/wiki/B.-An-advanced-example:-flake-with-random-vacancies-🚀)
+- [ADVANCED EXAMPLE](https://github.com/bellomia/HoneyTools/wiki/B.-An-advanced-example:-flake-with-random-vacancies)
 
 **NOTE:** what we do _not_ provide here is a full documentation of the API, which you can find [here](https://qcmplab.github.io/HoneyTools/) instead.
